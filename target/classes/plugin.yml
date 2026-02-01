@@ -1,0 +1,24 @@
+name: DaoLu
+version: ${version}
+main: net.daolu.Main
+api-version: "1.21"
+authors: [ThanhHuMon_Studio]
+
+softdepend: [Vault, PlayerPoints, PlaceholderAPI, LuckPerms, MMOItems]
+
+commands:
+  daoLu:
+    description: "Hệ thống Đạo Lữ & Gia Đình"
+    aliases: [d2, marry]
+
+permissions:
+  daoLu.admin:
+    default: op
+
+  daoLu.gender.nam:
+    description: "Giới tính Nam"
+    default: true
+
+  daoLu.gender.nu:
+    description: "Giới tính Nữ"
+    default: true

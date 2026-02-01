@@ -1,0 +1,80 @@
+# ==========================================================
+#        HỆ THỐNG ĐẠO LỮ - THANH HƯ MÔN STUDIO
+#        Version: 1.0 Premium
+# ==========================================================
+
+debug-mode: true
+
+# ----------------------------------------------------------
+# CẤU HÌNH TIN NHẮN (MESSAGES)
+# Hỗ trợ MiniMessage: <gradient:#color1:#color2>Text</gradient>
+# ----------------------------------------------------------
+messages:
+  prefix: "<gradient:#ff99aa:#ff5555><b>[Đạo Lữ]</b></gradient> <gray>» "
+  
+  # System
+  no-permission: "<red>Bạn không có quyền!"
+  player-offline: "<red>Người chơi {target} không trực tuyến."
+  inventory-full: "<red>Túi đồ của {target} đã đầy!"
+  not-enough-resource: "<red>Cần <yellow>{amount} {unit}</yellow> để thực hiện!"
+  payment-success: "<green>Thanh toán: <red>-{amount} {unit}"
+  
+  # Marry
+  marry-no-invite: "<red>Chưa có lời mời nào!"
+  marry-sent: "<green>Đã gửi lời mời tới {target}!"
+  marry-received: "<yellow>{player} <green>muốn kết đạo lữ! <aqua><click:run_command:'/daolu dongy {player}'>[ĐỒNG Ý]</click>"
+  marry-broadcast:
+    - "<newline><gradient:yellow:gold><b>⭐⭐ [ĐẠI HỶ] ⭐⭐</b></gradient>"
+    - "<aqua>{player}</aqua> <gray>❤️</gray> <light_purple>{target}</light_purple>"
+    - "<yellow>Đã chính thức kết thành Đạo Lữ!<newline>"
+
+  # Song Tu & Pregnancy
+  songtu-distance: "<red>Phải đứng cạnh nhau mới Song Tu được!"
+  songtu-lgbt: "<light_purple>Hai người song tu vui vẻ (Tăng tình cảm)!"
+  songtu-pregnant: "<gradient:light_purple:pink><b>[HỶ SỰ]</b></gradient> <yellow>{mother}</yellow> đã mang thai cốt nhục của <blue>{father}</blue>!"
+  songtu-fail: "<gray>Vận khí chưa tới, chưa thụ thai được."
+  family-max: "<red>Gia đình đã có {max} con! Không thể sinh thêm."
+
+  # Birth
+  birth-item-error: "<red>Phải cầm 'Giấy Mang Thai' trên tay!"
+  birth-time-error: "<red>Thai chưa đủ tháng! Đợi thêm {time} giây."
+  birth-broadcast:
+    - "<newline><gradient:gold:yellow><b>👶 CHÚC MỪNG GIA ĐÌNH {family}</b></gradient>"
+    - "<gray>Hạ sinh:</gray> {color}<b>{baby}</b> ({gender})<newline>"
+
+  # Item Names
+  item-pregnant-name: "<gradient:#ff99aa:#ff5555><b>🤰 DẤU HIỆU MANG THAI</b></gradient>"
+  item-pregnant-lore:
+    - "<gray>Cha: <blue>{father}"
+    - "<gray>Mẹ: <light_purple>{mother}"
+    - ""
+    - "<yellow>Còn lại: {time}s"
+
+# ----------------------------------------------------------
+# CẤU HÌNH CHI PHÍ
+# Type: VAULT, POINTS, ITEM, MMOITEMS
+# ----------------------------------------------------------
+chiphi:
+  cuoi:
+    type: "VAULT"
+    amount: 5000
+  doiten:
+    type: "POINTS"
+    amount: 100
+  sinhcon:
+    type: "MMOITEMS" # Ví dụ dùng MMOItems
+    amount: 1
+    mi-type: "CONSUMABLE"
+    mi-id: "KET_TINH_TINH_YEU"
+
+# Vật phẩm hồi tuổi thọ
+dientho:
+  tao_vang:
+    type: "ITEM"
+    material: "GOLDEN_APPLE"
+    years: 10
+  tien_dan:
+    type: "MMOITEMS"
+    mi-type: "CONSUMABLE"
+    mi-id: "TRUONG_SINH_DAN"
+    years: 50
